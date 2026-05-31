@@ -1,3 +1,5 @@
 This is a compilation of me practicing C++ and Arduino, nothing that special
 
-In addition, the code for Arduino is used in Tinkercad
+The code for Arduino is used in Tinkercad
+
+I don't know how to make folders but it will be done in the near future
